@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Demo panel de salud</title>
+<meta name="description" content="Demo interactiva: un panel que marca la automatización que ha dejado de ejecutarse, con datos inventados. Interactive demo with fictional data." />
+<link rel="icon" href="data:," />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="band"><div class="inner">
+  <div class="top"><p class="note" data-t="tag"></p>
+    <div class="languages" role="group" aria-label="Idioma / Language"><button data-language="es" lang="es">Español</button><button data-language="en" lang="en">English</button></div></div>
+  <h1 data-t="title"></h1><p class="lead" data-t="lead"></p>
+</div></header>
+<main>
+  <section class="band main-band"><div class="inner">
+    <div class="time">
+      <p><span data-t="clock"></span> <span id="clock"></span><br /><span id="date"></span></p>
+      <div class="controls"><button data-hours="1" data-t="hour"></button><button data-hours="6" data-t="sixHours"></button><button data-hours="24" data-t="day"></button><button id="play"></button></div>
+    </div>
+    <div class="panel">
+      <div class="versus">
+        <div id="others"><span data-t="others"></span><strong></strong><small></small></div>
+        <div id="ours"><span data-t="ours"></span><strong></strong><small></small></div>
+      </div>
+      <p id="message"></p>
+      <div class="axis-row" aria-hidden="true"><div class="axis" id="axis"></div></div>
+      <ul id="rows"></ul>
+      <ul class="legend">
+        <li><i></i><span data-legend="beat"></span></li>
+        <li><i class="bad"></i><span data-legend="bad"></span></li>
+        <li><i class="wait"></i><span data-legend="wait"></span></li>
+        <li><i class="limit"></i><span data-legend="limit"></span></li>
+      </ul>
+      <details><summary data-t="log"></summary><div class="scroll"><table id="log"></table></div></details>
+      <button id="reset" data-t="reset"></button>
+    </div>
+  </div></section>
+  <section class="band"><div class="inner">
+    <h2 data-t="limitTitle"></h2><p class="narrow" data-t="limitLead"></p>
+    <div class="limit-grid">
+      <div>
+        <dl class="numbers">
+          <div><dt data-t="falseDays"></dt><dd id="false-days"></dd></div>
+          <div><dt data-t="delay"></dt><dd id="delay"></dd></div>
+        </dl>
+        <p id="limit-note"></p>
+      </div>
+      <div>
+        <p class="limit-title" data-t="limitChart"></p>
+        <div id="bars" role="img"></div><div id="scale" aria-hidden="true"></div>
+        <label class="slider" for="limit"><span data-t="limitLabel"></span>: <output id="limit-value" for="limit"></output>
+          <input id="limit" type="range" min="6" max="48" step="1" /></label>
+        <label class="check" for="monthly"><input id="monthly" type="checkbox" /><span data-t="monthly"></span></label>
+      </div>
+    </div>
+  </div></section>
+  <section class="band fail-band"><div class="inner">
+    <h2 data-t="failTitle"></h2><p class="narrow" data-t="failLead"></p>
+    <div class="fail-grid"><div id="fails" role="group"></div><div class="panel" id="result" aria-live="polite"></div></div>
+  </div></section>
+  <section class="band"><div class="inner">
+    <h2 data-t="howTitle"></h2><div id="how"></div>
+    <div class="foot note"><p data-t="foot"></p><p><a href="https://github.com/carmenhat/demo-panel-salud" data-t="code"></a></p></div>
+  </div></section>
+</main>
+<noscript>Esta demo necesita JavaScript. This demo needs JavaScript.</noscript>
+<script src="src/health.js"></script>
+<script src="src/office.js"></script>
+<script src="src/failures.js"></script>
+<script src="src/texts.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>
