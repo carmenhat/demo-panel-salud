@@ -93,7 +93,7 @@
       ['No sustituye a los avisos', 'Hay que abrirlo para verlo. Las que no pueden esperar avisan además por su cuenta.'],
     ],
     foot: 'Hecho por Carmen Esteban. Uso uno así para vigilar las automatizaciones que mantengo. Esta demo está escrita desde cero y no contiene código, datos ni nombres de ninguna empresa.',
-    code: 'Ver el código en GitHub',
+    code: 'Ver el código en GitHub', more: 'Más demos y proyectos',
   };
   const en = {
     lang: 'en-GB',
@@ -188,7 +188,7 @@
       ['It doesn’t replace alerts', 'You have to open it to see it. The ones that can’t wait also send their own alerts.'],
     ],
     foot: 'Made by Carmen Esteban. I use one like this to watch over the automations I maintain. This demo was written from scratch and contains no code, data or names from any company.',
-    code: 'View the code on GitHub',
+    code: 'View the code on GitHub', more: 'More demos and projects',
   };
   globalThis.Texts = { es, en };
 })();

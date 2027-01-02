@@ -165,6 +165,7 @@
     language = next;
     const t = text();
     document.documentElement.lang = language;
+    document.getElementById('more').href = `https://carmenhat.github.io/#${language}`;
     document.title = t.docTitle;
     for (const node of document.querySelectorAll('[data-t]')) node.textContent = t[node.dataset.t];
     for (const node of document.querySelectorAll('[data-legend]')) node.textContent = t.legend[node.dataset.legend];
